@@ -1,0 +1,112 @@
+# Cases and their reference (trigger) dates
+#
+# window: trigger - pre_months  ...  trigger + post_months
+
+[window]
+pre_months = 36   # 24-month analysis window + 12-month anomaly baseline
+post_months = 24
+
+# ---------------------------------------------------------------- collapse
+
+[[case]]
+id = "LK"
+iso2 = "LK"
+name = "Sri Lanka"
+group = "collapse"
+pathway = "economic"
+trigger = "2022-04-12"
+trigger_rule = "Sovereign default announcement (suspension of external debt service)"
+status = "confirmed"
+
+[[case]]
+id = "LB"
+iso2 = "LB"
+name = "Lebanon"
+group = "collapse"
+pathway = "economic"
+trigger = "2019-10-17"
+trigger_rule = "Onset of nationwide protests and bank closures; alternative: 2020-03-07 Eurobond default"
+status = "confirmed: onset 2019-10-17 chosen over default"
+
+[[case]]
+id = "SD"
+iso2 = "SD"
+name = "Sudan"
+group = "collapse"
+pathway = "armed_conflict"
+trigger = "2023-04-15"
+trigger_rule = "First SAF-RSF battle day in Khartoum (ACLED)"
+status = "confirmed"
+
+[[case]]
+id = "ET"
+iso2 = "ET"
+name = "Ethiopia (Tigray)"
+group = "collapse"
+pathway = "armed_conflict"
+trigger = "2020-11-04"
+trigger_rule = "Start of federal military operation in Tigray (ACLED)"
+status = "confirmed; national-level data only, Tigray is sub-national"
+
+[[case]]
+id = "MM"
+iso2 = "MM"
+name = "Myanmar"
+group = "collapse"
+pathway = "armed_conflict"
+trigger = "2021-02-01"
+trigger_rule = "Military coup date"
+status = "confirmed"
+
+# --------------------------------------------------------------- near-miss
+# near-misses: comparable stress, no collapse; date = peak stress
+
+[[case]]
+id = "PK"
+iso2 = "PK"
+name = "Pakistan"
+group = "near_miss_candidate"
+pathway = "economic"
+trigger = "2023-06-30"
+trigger_rule = "Peak stress: IMF stand-by arrangement agreed to avert default"
+status = "confirmed near-miss"
+
+[[case]]
+id = "EG"
+iso2 = "EG"
+name = "Egypt"
+group = "near_miss_candidate"
+pathway = "economic"
+trigger = "2023-01-11"
+trigger_rule = "Peak stress: sharp pound devaluation / FX crisis"
+status = "confirmed near-miss"
+
+[[case]]
+id = "GH"
+iso2 = "GH"
+name = "Ghana"
+group = "near_miss_candidate"
+pathway = "economic"
+trigger = "2022-12-19"
+trigger_rule = "External debt-service suspension"
+status = "excluded: Ghana defaulted in Dec 2022, so it is not a near-miss"
+
+[[case]]
+id = "KE"
+iso2 = "KE"
+name = "Kenya"
+group = "near_miss_candidate"
+pathway = "armed_conflict"
+trigger = "2024-06-25"
+trigger_rule = "Peak stress: Finance Bill protests, parliament breached"
+status = "reserve near-miss; used in robustness and in the event analysis"
+
+[[case]]
+id = "NG"
+iso2 = "NG"
+name = "Nigeria"
+group = "near_miss_candidate"
+pathway = "armed_conflict"
+trigger = "2020-10-20"
+trigger_rule = "Peak stress: #EndSARS protests, Lekki shooting"
+status = "confirmed near-miss, flagged weak (short protest crackdown)"

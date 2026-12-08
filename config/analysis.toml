@@ -1,0 +1,63 @@
+# Analysis settings, fixed before the results were seen.
+
+# The real-data commands refuse to run until memo_sent is true.
+memo_sent = true   # treated as sent 2026-09-30
+
+[cases]
+collapse = ["LK", "LB", "SD", "ET", "MM"]
+near_miss = ["PK", "EG", "NG"]
+reserve = ["KE"]
+
+[window]
+baseline_weeks = [-156, -105]   # z-score baseline (weeks relative to trigger)
+pre_weeks = [-104, -1]          # break detection runs here
+post_weeks = [0, 104]
+
+[signals]
+buffer_days = 30                 # after each ORDERED restriction ends
+exclude_scope = "national_full"   # or "national", "all"
+legacy_weeks = 26                # restriction-legacy covariate lookback
+ooni_block_share = 0.5           # drop Tor above this OONI anomaly share
+gt_min_nonzero = 0.5             # min non-zero share of baseline weeks
+gt_spike_median = 2              # at or below: re-pull in 2-year windows
+informational = ["tor_relay", "tor_bridge", "gt_circumvention__VPN", "gt_circumvention__proxy",
+                 "gt_circumvention__Psiphon", "gt_circumvention__Tor_Browser"]
+financial = ["fx_depreciation", "gt_crypto__Bitcoin", "gt_crypto__USDT", "gt_crypto__Binance"]
+grain = "week"                   # "week" or "month"
+
+[breaks]
+method = "dynp"                  # "dynp" (primary) or "pelt" (check)
+max_breaks = 3
+min_size = 12                    # weeks
+ci = 0.90
+bootstrap = 1000
+block = 8                        # moving-block length, weeks
+seed = 20260930
+
+[events]
+# Event analysis (plan frozen on 2026-10-16, before results).
+# events-run and events-robustness refuse to run unless plan_frozen is true.
+plan_frozen = true
+event_file = "coding/events_final.csv"
+# windows in weeks relative to day 0 (week 0 = day 0..6)
+baseline = [-12, -5]
+anticipation = [-4, -1]
+response = [0, 3]
+persistence = [4, 11]
+clean_runup_weeks = 12
+min_group_n = 5                    # smaller groups: descriptive only
+min_coverage = 0.5                 # share of non-missing points needed in a window
+seasonal_max_years = 4             # other years used for the seasonal adjustment
+equivalence_margins = [0.25, 0.5, 1.0]
+equivalence_main = 0.5             # placebo-SD units
+alpha = 0.05
+# placebo windows: same span (-12..+11 weeks), non-overlapping, no event inside
+# [start - exclude_before, end + exclude_after] of any event of either domain
+placebo_exclude_before_weeks = 4   # an event's anticipation window
+placebo_exclude_after_weeks = 12   # an event's persistence window
+placebo_min_case = 3               # fewer: use pooled placebos
+placebo_draws = 50                 # random packings tried
+bootstrap = 1000                   # cluster bootstrap reps
+permutations = 2000
+seed = 20261009
+tor_full_history = true           # use the 2016-2025 Tor history

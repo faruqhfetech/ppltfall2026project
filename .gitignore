@@ -1,0 +1,24 @@
+# raw and intermediate data are not committed; data/shared/ (processed, without ACLED) is
+data/raw/**
+data/interim/**
+data/final/**
+!data/**/.gitkeep
+
+# coursework, submissions and retired material
+archive/
+methodology/
+
+# logs, python caches, environments
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# editors, OS files, secrets
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env

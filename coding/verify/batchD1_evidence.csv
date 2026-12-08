@@ -1,0 +1,9 @@
+event_uid,field,url,quote,accessed
+ET-C-2019-06-11,scope,https://ooni.org/post/ethiopia-whatsapp-telegram/,[PARAPHRASE] Internet access and Short Message Services (SMS) were disconnected intermittently across the country.,2026-10-16
+ET-C-2019-06-11,start,https://ooni.org/post/ethiopia-whatsapp-telegram/,[PARAPHRASE] It started at ~ 7:00 UTC on 11th June 2019.,2026-10-16
+ET-C-2019-06-11,source_type,https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-ethiopia-11-june-2019/,[PARAPHRASE] Page does not name an authority that ordered the shutdown; Ethio Telecom carried out the cut.,2026-10-16
+ET-C-2019-06-22,source_type,https://netblocks.org/reports/ethiopia-internet-shutdown-continues-following-reported-coup-attempt-xAG4DmBz,It remains unclear which party ordered the internet shutdown in the first place.,2026-10-16
+ET-C-2019-06-22,scope,https://ooni.org/post/resurgence-internet-censorship-ethiopia-2019/,It was subsequently reported that a nationwide internet blackout occurred,2026-10-16
+SD-C-2023-04-23,source_type,https://smex.org/internet-and-telecom-shutdowns-in-sudan-who-is-responsible/,the Sudanese Armed Forces announced that the RSF occupied Sudatel Center,2026-10-16
+SD-C-2024-02-02,source_type,https://cpj.org/2024/02/cpj-alarmed-by-extended-communications-blackout-in-sudan/,[PARAPHRASE] CPJ was unable to determine the source of the shutdown; Access Now and DRL-Sudan said RSF responsible; RSF blamed the army.,2026-10-16
+SD-C-2024-02-02,start,https://pulse.internetsociety.org/fr/shutdowns/sudan-feb-2024/,[PARAPHRASE] Start listed as 2 fevrier 2024 14:15 UTC; Access Now: Rapid Support Forces (RSF) is reported to have hit the internet kill switch in Sudan on 2 February.,2026-10-16

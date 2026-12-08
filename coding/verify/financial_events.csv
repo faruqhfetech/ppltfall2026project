@@ -1,0 +1,24 @@
+event_uid,keepiton_event_ids,case_id,domain,source_type,subtype,scope,start,start_precision,end,predictability,verified,note
+LK-F-2022-03-07,,LK,financial,failure,float,national,2022-03-07,exact,,sudden,yes,CBSL policy package (Monetary Board decision 4 Mar) published 7 Mar with immediate effect; forced move after reserve depletion coded failure. Official PDF unreadable via fetch; CBSL HTML page used.
+LK-F-2022-04-12,,LK,financial,failure,debt_default,national,2022-04-12,exact,,sudden,yes,Finance ministry suspends external debt service effective 5pm. NPR URL timed out.
+LB-F-2019-10-18,,LB,financial,failure,bank_closure,national,2019-10-18,within_week,2019-11-01,sudden,yes,"Closure decided by Association of Banks (private body) amid protests, coded failure. ABL release of 18 Oct announces closure for 19 Oct; Asia Times count (7th day on 25 Oct) implies start ~18 Oct, hence within_week. Ahram 354632 returned 403."
+LB-F-2019-11-17,,LB,financial,unclear,withdrawal_limit,national,2019-11-17,exact,,sudden,yes,"Borderline: caps set by the banks association, not by law, but agreed in consultation with BDL; informal curbs reported from 1 Nov reopening. Ahram 356108 returned 403."
+LB-F-2020-03-07,,LB,financial,failure,debt_default,national,2020-03-07,exact,,unclear,yes,Maturity date (9 Mar) known in advance but default decision only announced 7 Mar.
+LB-F-2020-04-21,,LB,financial,restriction,other,national,2020-04-21,exact,,sudden,partial,"BDL Circular 151: FX deposits withdrawable only in lira at a below-market rate (de facto haircut). Source is a bank research blog, not BDL text; rate wording conflicts (blog says market rate; Al Jazeera 2021 says 3,900)."
+SD-F-2021-02-21,,SD,financial,failure,float,national,2021-02-21,exact,,sudden,yes,Central Bank of Sudan partial float/unification 55->~375. Forced IMF-linked devaluation coded failure. gulftoday URL 403.
+SD-F-2022-03-07,,SD,financial,failure,float,national,2022-03-07,within_week,,sudden,partial,"Added. Central Banking (9 Mar) confirms liberalisation following 6 Mar unification decision; exact day 7 Mar seen only in search snippets (Sudan Tribune, Bloomberg, EastAfrican all 403)."
+ET-F-2020-09-14,,ET,financial,restriction,other,national,2020-09-14,exact,,sudden,yes,"Demonetisation of 10/50/100 notes with 3-month exchange window. Withdrawal/cash-holding limits predate this event (earlier directives), not part of it."
+MM-F-2021-02-01,,MM,financial,failure,bank_closure,national,2021-02-01,within_week,,sudden,partial,Banks closed after coup as staff joined CDM; exact closure day not confirmed in opened sources.
+MM-F-2021-03-01,,MM,financial,restriction,withdrawal_limit,national,2021-03-01,exact,,unclear,yes,"Added. CBM letter capping ATM and weekly cash withdrawals effective 1 Mar 2021; announcement date (~28 Feb, Bloomberg paywalled) not opened."
+MM-F-2022-04-03,,MM,financial,restriction,capital_control,national,2022-04-03,exact,,sudden,yes,CBM Notification 12/2022 FX conversion. allenandgledhill URL ECONNRESET.
+MM-F-2022-08-05,,MM,financial,failure,devaluation,national,2022-08-05,exact,,unclear,yes,Official reference rate 1850->2100. No opened source on advance notice.
+PK-F-2023-01-26,,PK,financial,failure,float,national,2023-01-26,exact,,sudden,yes,Exchange companies dropped informal cap (reported as in consultation with SBP); 9.6% one-day fall. Gulf Today 403; thewire returned headline only.
+EG-F-2022-02-13,,EG,financial,restriction,capital_control,national,2022-02-13,exact,,sudden,partial,"Added. CBE requires letters of credit for imports (trade-finance FX rationing; borderline as money-access restriction). Effective date conflicts across sources (12 Feb, 22 Feb, March)."
+EG-F-2022-03-21,,EG,financial,failure,devaluation,national,2022-03-21,exact,,sudden,yes,"Size reported 14% (Reuters) vs 16-17% (other outlets), measure-dependent."
+EG-F-2022-10-27,,EG,financial,failure,float,national,2022-10-27,exact,,sudden,yes,
+EG-F-2023-01-11,,EG,financial,failure,devaluation,national,2023-01-11,exact,,unclear,yes,Kept as distinct sharp fall; candidate 2023-01-04 not confirmed by any opened source.
+EG-F-2024-03-06,,EG,financial,failure,float,national,2024-03-06,exact,,sudden,yes,Al Jazeera URL 404; CNBC 403; Enterprise used.
+NG-F-2020-03-20,,NG,financial,failure,devaluation,national,2020-03-20,exact,,unclear,yes,"Business Recorder (403, snippet only) dates the adjustment to a Monday; The Will (dated 20 Mar) chosen. Bloomberg 403."
+NG-F-2021-02-05,,NG,financial,restriction,crypto_ban,national,2021-02-05,exact,,sudden,yes,Guardian.ng and Technext 403; Digital Policy Alert used.
+NG-F-2021-05-25,,NG,financial,failure,devaluation,national,2021-05-25,exact,,unclear,yes,Added. CBN replaces 379 official rate with NAFEX ~410.
+NG-F-2021-07-27,,NG,financial,restriction,capital_control,national,2021-07-27,exact,,sudden,yes,Added. CBN halts FX sales to BDCs (announced at MPC briefing).

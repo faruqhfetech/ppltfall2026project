@@ -1,0 +1,10 @@
+case_id,informational,financial
+EG,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy, gt_circumvention__Psiphon, gt_circumvention__Tor_Browser","fx_depreciation, gt_crypto__Bitcoin, gt_crypto__Binance"
+ET,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy, gt_circumvention__Psiphon","fx_depreciation, gt_crypto__Bitcoin"
+KE,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy, gt_circumvention__Tor_Browser","fx_depreciation, gt_crypto__Bitcoin, gt_crypto__USDT, gt_crypto__Binance"
+LB,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy","fx_depreciation, gt_crypto__Bitcoin"
+LK,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy","fx_depreciation, gt_crypto__Bitcoin"
+MM,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy","fx_depreciation, gt_crypto__Bitcoin"
+NG,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy, gt_circumvention__Psiphon","fx_depreciation, gt_crypto__Bitcoin, gt_crypto__Binance"
+PK,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy, gt_circumvention__Psiphon, gt_circumvention__Tor_Browser","fx_depreciation, gt_crypto__Bitcoin, gt_crypto__USDT, gt_crypto__Binance"
+SD,"tor_relay, tor_bridge, gt_circumvention__VPN, gt_circumvention__proxy",fx_depreciation

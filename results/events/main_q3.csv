@@ -1,0 +1,3 @@
+test,measure_used,n,n_cases,n_placebo,est,ci_lo,ci_hi,p_perm,share_above_p90,descriptive,p_boot,share_above_baseline
+persistence vs placebo,own-domain index,26,9,126.0,0.19336268108191806,-0.35916791577662627,0.8845593509754157,0.1794102948525737,0.07692307692307693,False,,
+persistence vs 0,,26,9,,0.32756703753637784,-0.21105150291518487,0.9609585676277989,,,False,0.129,0.5

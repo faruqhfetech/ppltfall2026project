@@ -1,0 +1,5 @@
+domain,source,measure_used,n,n_cases,n_placebo,est,ci_lo,ci_hi,p_perm,share_above_p90,descriptive
+communication,restriction,index_communication,12,4.0,56.0,1.8066621226056598,0.22530655094415175,5.441764536521468,0.0014992503748125937,0.6666666666666666,False
+communication,failure,,0,,,,,,,,
+financial,restriction,index_financial,1,1.0,6.0,1.2152113510863551,0.39497065874305853,1.9373352006489868,,1.0,True
+financial,failure,index_financial,9,6.0,34.0,-0.23574162505908858,-1.053634335136199,0.37075462706293416,0.704647676161919,0.0,False

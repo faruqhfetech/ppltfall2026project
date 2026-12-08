@@ -1,0 +1,14 @@
+event_uid,field,url,quote,accessed
+SD-C-2020-09-13,start,https://smex.org/noexamshutdown-4-mena-countries-shut-down-the-internet-so-far-to-fight-cheating/,"On September 16, ZAIN Sudan notified its subscribers via SMS",2026-10-16
+SD-C-2020-09-13,source_type,https://www.dabangasudan.org/en/wp-json/wp/v2/posts/172297,The directives came from the judiciary,2026-10-16
+SD-C-2020-09-13,scope,https://smex.org/noexamshutdown-4-mena-countries-shut-down-the-internet-so-far-to-fight-cheating/,"ZAIN Sudan explained that the blackout is due to the high school exams,",2026-10-16
+SD-C-2021-12-25,predictability,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,with service cut for some 16 hours ahead of planned demonstrations,2026-10-16
+SD-C-2021-12-25,start,https://www.accessnow.org/update-internet-shutdown-sudan/,"internet services were disrupted on Saturday, 25 December",2026-10-16
+SD-C-2022-01-02,start,https://www.accessnow.org/update-internet-shutdown-sudan/,"authorities again disrupted the internet, this time for 12 hours",2026-10-16
+SD-C-2022-01-02,end,https://www.arabnews.com/node/1996706/middle-east,They were restored in the evening.,2026-10-16
+LB-C-2019-05-24,source_type,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,"Dated 24 May, the memo cites an order from the public prosecutor's office.",2026-10-16
+LB-C-2019-05-24,source_type,https://newarab.com/news/lebanon-blocks-gay-dating-app-grindr-angering-lgbti-community,A request from the public prosecutor ordered internet service providers to block the app and its associated site,2026-10-16
+LB-C-2019-05-24,scope,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,orders ISPs to block access to Grindr's website and an associated IP address,2026-10-16
+LB-C-2019-05-24,scope,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,"Should the ban be fully implemented, it would affect all ISPs and consequently all Grindr users in the country.",2026-10-16
+LB-C-2019-05-24,start,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,"Dated 24 May, the memo cites an order from the public prosecutor's office.",2026-10-16
+LB-C-2019-05-24,subtype,https://smex.org/grindr-ban-lebanese-courts-restricts-lgbtq-rights/,Ogero only bans websites based on judicial orders.,2026-10-16

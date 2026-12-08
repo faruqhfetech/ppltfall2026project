@@ -1,0 +1,44 @@
+event_uid,field,url,quote,accessed
+KE-C-2023-11-08,subtype,https://explorer.ooni.org/findings/228466228201,"For the first time, we observed the blocking of Telegram in Kenya.",2026-10-10
+KE-C-2023-11-08,start,https://explorer.ooni.org/findings/228466228201,"November 8, 2023 UTC – November 24, 2023 UTC",2026-10-10
+KE-C-2023-11-08,end,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,"OONI data shows that the blocking of Telegram was lifted by 25th November 2023, which correlates with the end of the 2023 KCSE exams .",2026-10-10
+KE-C-2023-11-08,scope,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,"Safaricom ( AS33771 and AS37061 ) and Airtel ( AS36926 ), and persistently blocked on Jambonet (AS12455) .",2026-10-10
+KE-C-2023-11-08,source_type,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,While the official government letter requesting ISPs in Kenya to block access to Telegram in 2023 does not appear to be publicly available,2026-10-10
+KE-C-2023-11-08,predictability,https://knec.ac.ke/wp-content/uploads/2023/05/2023-KCSE-Timetable-02.05.23.pdf,"THURSDAY 23/11/2023 ... FRIDAY 24/11/2023 [final dated entries of the 2023 KCSE timetable, published May 2023]",2026-10-10
+KE-C-2024-06-25,source_type,https://pulse.internetsociety.org/blog/kenya-internet-disrupted-amidst-protests,we cannot verify whether the disruption was due to actions of the Kenyan government,2026-10-10
+KE-C-2024-06-25,source_type,https://www.businessdailyafrica.com/bd/corporate/companies/ps-contradicts-safaricom-airtel-on-internet-outage--4670844,This outage was caused by reduced bandwidth on some cables that carry Internet traffic.,2026-10-10
+KE-C-2024-06-25,source_type,https://www.businessdailyafrica.com/bd/corporate/companies/ps-contradicts-safaricom-airtel-on-internet-outage--4670844,we're still yet to establish and narrow down the exact cause,2026-10-10
+KE-C-2024-06-25,scope,https://pulse.internetsociety.org/blog/kenya-internet-disrupted-amidst-protests,across Kenyan networks,2026-10-10
+KE-C-2024-06-25,start,https://pulse.internetsociety.org/blog/kenya-internet-disrupted-amidst-protests,"[tool extraction, not verbatim] IODA and Cloudflare showed a drop starting around 13:20 UTC on 25 June 2024",2026-10-10
+KE-C-2024-06-25,end,https://pulse.internetsociety.org/blog/kenya-internet-disrupted-amidst-protests,"[tool extraction, not verbatim] Connectivity was back to normal by 01:00 UTC on 26 June 2024",2026-10-10
+KE-C-2024-11-07,source_type,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,The block was reportedly requested by the Communications Authority of Kenya (CA) to prevent cheating during the national exams.,2026-10-10
+KE-C-2024-11-07,source_type,https://www.techloy.com/telegram-faces-restrictions-in-kenya-over-exam-cheating/,the Communications Authority of Kenya (CA) temporarily shut down Telegram,2026-10-10
+KE-C-2024-11-07,start,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,presented a substantial volume of anomalies between 7th November 2024 to 22nd November 2024 (which correlates with the last day of the 2024 KCSE exams ),2026-10-10
+KE-C-2024-11-07,end,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,access to Telegram Web (web.telegram.org) remained blocked on Safaricom networks ( AS33771 and AS37061 ) until 29th November 2024.,2026-10-10
+KE-C-2024-11-07,scope,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,"the leaked letter from 2024 mentions that all ISPs in Kenya should block access to Telegram between 7am to 10am, and between 1pm to 4pm",2026-10-10
+KE-C-2024-11-07,predictability,https://ooni.org/documents/ooni-report-kenya-telegram-blocking-kcse-exams.pdf,"(from Monday until Friday, up until 22nd November 2024) – which correlates with the timings of the 2024 KCSE exams .",2026-10-10
+KE-C-2024-11-07,predictability,https://knec.ac.ke/wp-content/uploads/2024/03/2024-KCSE.pdf,"THURSDAY 21/11/2024 ... FRIDAY 22/11/2024 [final dated entries of the 2024 KCSE timetable, published March 2024]",2026-10-10
+KE-C-2025-06-25,subtype,https://explorer.ooni.org/findings/224470320900,seems to be limited to Telegram's web service,2026-10-10
+KE-C-2025-06-25,start,https://explorer.ooni.org/findings/224470320900,Telegram Web services were inaccessible starting from 11:50 UTC (14:50 local time),2026-10-10
+KE-C-2025-06-25,end,https://explorer.ooni.org/findings/224470320900,"The block was lifted the same day, 25th June 2025.",2026-10-10
+KE-C-2025-06-25,scope,https://www.kenyans.co.ke/news/113506-telegram-restricted-kenya-amid-charged-demos-nairobi,Confirmed: Live metrics show restrictions to the messaging platform Telegram in Kenya are now in effect.,2026-10-10
+KE-C-2025-06-25,predictability,https://explorer.ooni.org/findings/224470320900,"On 25th June 2025, Telegram was blocked in Kenya on at least three networks amid anti-government protests.",2026-10-10
+KE-C-2025-07-07,start,https://www.kenyans.co.ke/news/113922-netblocks-confirms-four-hour-telegram-outage-saba-saba-day,"during the morning hours of Monday, July 7",2026-10-10
+KE-C-2025-07-07,scope,https://www.kenyans.co.ke/news/113922-netblocks-confirms-four-hour-telegram-outage-saba-saba-day,across multiple Internet Service Providers (ISPs),2026-10-10
+KE-C-2025-07-07,end,https://www.kenyans.co.ke/news/113922-netblocks-confirms-four-hour-telegram-outage-saba-saba-day,from 4am to 8am,2026-10-10
+KE-C-2025-11-03,start,https://www.kenyans.co.ke/news/117671-telegram-restricted-kenya-kcse-exams-begin,"Confirmed: Metrics show that messaging app Telegram has been restricted in Kenya as KCSE school exams are held,",2026-10-10
+KE-C-2025-11-03,predictability,https://knec.ac.ke/wp-content/uploads/2025/02/2025-KCSE-Timetable-Oct-Nov.pdf,2.10 MONDAY 03/11/2025 8.00 am – 10.00 am (1st session) 68. 101/1 English (Functional Skills),2026-10-10
+KE-C-2025-11-03,end,https://knec.ac.ke/wp-content/uploads/2025/02/2025-KCSE-Timetable-Oct-Nov.pdf,THURSDAY 20/11/2025 ... FRIDAY 21/11/2025 [final dated entries of the 2025 KCSE timetable],2026-10-10
+LB-C-2019-05-24,source_type,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,an order from the public prosecutor's office,2026-10-10
+LB-C-2019-05-24,scope,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,"Should the ban be fully implemented, it would affect all ISPs and consequently all Grindr users in the country.",2026-10-10
+LB-C-2019-05-24,start,https://www.middleeasteye.net/news/activists-slam-lebanons-telecoms-ministry-after-it-bans-grindr-app,"[tool extraction, not verbatim] The memo is dated 24 May 2019.",2026-10-10
+LB-C-2019-05-24,start,https://smex.org/statement-block-of-grindr-app-in-lebanon,the 3G and 4G mobile data networks of Alfa and Touch,2026-10-10
+LB-C-2019-05-24,end,https://ooni.org/post/2023-jordan-blocks-grindr/,"Qatar, Lebanon, Pakistan, and China",2026-10-10
+LK-C-2022-04-02,source_type,https://globalvoices.org/2022/04/04/social-media-platforms-in-sri-lanka-briefly-restricted-amidst-curfew-and-protests/,a request made by the Ministry of Defence,2026-10-10
+LK-C-2022-04-02,scope,https://globalvoices.org/2022/04/04/social-media-platforms-in-sri-lanka-briefly-restricted-amidst-curfew-and-protests/,a nationwide social media blackout,2026-10-10
+LK-C-2022-04-02,start,https://globalvoices.org/2022/04/04/social-media-platforms-in-sri-lanka-briefly-restricted-amidst-curfew-and-protests/,restricted at around the end of April 2 local time,2026-10-10
+LK-C-2022-04-02,end,https://globalvoices.org/2022/04/04/social-media-platforms-in-sri-lanka-briefly-restricted-amidst-curfew-and-protests/,blocked for around 16 hours,2026-10-10
+NG-C-2021-06-04,source_type,https://techcentral.co.za/?p=206569,The Nigerian government suspended Twitter,2026-10-10
+NG-C-2021-06-04,scope,https://techcentral.co.za/?p=206569,Telecommunications companies subsequently blocked access to users in Nigeria.,2026-10-10
+NG-C-2021-06-04,start,https://techcentral.co.za/?p=206569,4 June,2026-10-10
+NG-C-2021-06-04,end,https://techcentral.co.za/?p=206569,from midnight of 13 January 2022,2026-10-10

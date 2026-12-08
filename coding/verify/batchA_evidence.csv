@@ -1,0 +1,84 @@
+event_uid,field,url,quote,accessed
+ET-C-2019-06-11,start,https://netblocks.org/reports/total-internet-outage-identified-in-ethiopia-gBLkVoA4,Ethiopia's internet has been totally cut off as of 7:30 a.m. UTC Tuesday 11 June 2019.,2026-10-10
+ET-C-2019-06-11,scope,https://netblocks.org/reports/total-internet-outage-identified-in-ethiopia-gBLkVoA4,Ethiopia's internet has been totally cut off,2026-10-10
+ET-C-2019-06-11,end,https://netblocks.org/reports/total-internet-outage-identified-in-ethiopia-gBLkVoA4,Nationwide internet connectivity in Ethiopia appeared to return to ordinary levels by Tuesday 18 June 2019.,2026-10-10
+ET-C-2019-06-11,predictability,https://netblocks.org/reports/total-internet-outage-identified-in-ethiopia-gBLkVoA4,is believed to be a measure to counter cheating during national secondary school final exams.,2026-10-10
+ET-C-2019-06-11,predictability,https://ooni.org/post/resurgence-internet-censorship-ethiopia-2019/,These events coincided with Ethiopia's national high school exams,2026-10-10
+ET-C-2019-06-11,source_type,https://netblocks.org/reports/total-internet-outage-identified-in-ethiopia-gBLkVoA4,is believed to be a measure to counter cheating during national secondary school final exams.,2026-10-10
+ET-C-2019-06-22,start,https://ooni.org/post/resurgence-internet-censorship-ethiopia-2019/,"On 22nd June 2019, following an alleged coup attempt in the Amhara region, access to the internet was shut down again.",2026-10-10
+ET-C-2019-06-22,scope,https://netblocks.org/reports/ethiopia-internet-shutdown-continues-following-reported-coup-attempt-xAG4DmBz,the outage rapidly progressed to have nationwide impact.,2026-10-10
+ET-C-2019-06-22,source_type,https://netblocks.org/reports/ethiopia-internet-shutdown-continues-following-reported-coup-attempt-xAG4DmBz,It remains unclear which party ordered the internet shutdown in the first place.,2026-10-10
+ET-C-2019-06-22,end,https://netblocks.org/reports/ethiopia-partially-restores-internet-days-after-amhara-coup-attempt-blackout-V8xxlo8k,Internet access is in the process of being restored in Ethiopia as of 6:00 a.m. UTC Thursday 27 June.,2026-10-10
+ET-C-2019-06-22,end,https://ooni.org/post/resurgence-internet-censorship-ethiopia-2019/,"Once internet access was restored in Ethiopia on 27th June 2019, access to major social media platforms was blocked.",2026-10-10
+ET-C-2019-06-22,subtype,https://netblocks.org/reports/ethiopia-partially-restores-internet-days-after-amhara-coup-attempt-blackout-V8xxlo8k,"Facebook, Instagram, Messenger and WhatsApp web and CDN and some VPN sites now restricted.",2026-10-10
+ET-C-2019-06-22,predictability,https://netblocks.org/reports/ethiopia-internet-shutdown-continues-following-reported-coup-attempt-xAG4DmBz,armed men tried to unseat the Amhara Regional State Government by force.,2026-10-10
+ET-C-2020-06-30,start,https://www.accessnow.org/back-in-the-dark-ethiopia-shuts-down-internet-once-again/,"At approximately 09:00 EAT today, Tuesday, June 30,",2026-10-10
+ET-C-2020-06-30,source_type,https://www.accessnow.org/back-in-the-dark-ethiopia-shuts-down-internet-once-again/,implemented by the Ethiopian government.,2026-10-10
+ET-C-2020-06-30,scope,https://www.accessnow.org/back-in-the-dark-ethiopia-shuts-down-internet-once-again/,cutting the entire nation off,2026-10-10
+ET-C-2020-06-30,predictability,https://www.accessnow.org/back-in-the-dark-ethiopia-shuts-down-internet-once-again/,"demanding justice for the killing of Oromo musician, Haacaaluu Hundeessaa.",2026-10-10
+ET-C-2021-05-17,subtype,https://von.gov.ng/ethiopia-restores-access-to-social-media-platforms-netblocks/,"Facebook, WhatsApp and Instagram",2026-10-10
+ET-C-2021-05-17,scope,https://von.gov.ng/ethiopia-restores-access-to-social-media-platforms-netblocks/,NetBlocks observed the restrictions at six locations across Ethiopia.,2026-10-10
+ET-C-2021-05-17,end,https://von.gov.ng/ethiopia-restores-access-to-social-media-platforms-netblocks/,Service to impacted online platforms in Ethiopia has been restored as of Monday mid-morning.,2026-10-10
+ET-C-2021-05-17,start,https://theafricanmirror.africa/news/social-media-restrictions-lifted-in-ethiopia/,earlier on Monday,2026-10-10
+ET-C-2021-05-17,source_type,https://von.gov.ng/ethiopia-restores-access-to-social-media-platforms-netblocks/,did not immediately respond to phone calls and text messages seeking comment.,2026-10-10
+SD-C-2020-09-13,source_type,https://smex.org/noexamshutdown-4-mena-countries-shut-down-the-internet-so-far-to-fight-cheating/,Sudan's new government elected to disrupt the internet during exams as well.,2026-10-10
+SD-C-2020-09-13,end,https://smex.org/noexamshutdown-4-mena-countries-shut-down-the-internet-so-far-to-fight-cheating/,"This process will continue until September 24, 2020.",2026-10-10
+SD-C-2020-09-13,predictability,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] National exams held September 13-24, 2020; authorities disrupted internet services for three hours during the exams.",2026-10-10
+SD-C-2020-09-13,start,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] National exams held September 13-24, 2020.",2026-10-10
+SD-C-2021-06-19,source_type,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,shut down mobile internet connection,2026-10-10
+SD-C-2021-06-19,source_type,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] Sudan's public prosecutor directed ISPs to shut down mobile internet at the request of the Ministry of Education.",2026-10-10
+SD-C-2021-06-19,start,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] Kentik data showed internet traffic into Sudan dropping between 8:00 and 11:00 a.m. local time on June 19, the first day of exams.",2026-10-10
+SD-C-2021-06-19,predictability,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] Exam days from June 19-30, according to Sudan's Telecommunications and Post Regulatory Authority.",2026-10-10
+SD-C-2021-06-19,end,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] Exam days from June 19-30.",2026-10-10
+SD-C-2021-06-19,scope,https://www.accessnow.org/mena-internet-shutdowns-during-exams/,"[paraphrase from fetch summary, not verbatim] internet traffic into Sudan dropping between 8:00 and 11:00 a.m. local time.",2026-10-10
+SD-C-2021-10-25,start,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,a significant disruption to internet service in Sudan from the morning of Monday 25 October 2021,2026-10-10
+SD-C-2021-10-25,scope,https://www.accessnow.org/update-internet-shutdown-sudan/,The shutdown is affecting both fixed and mobile internet connectivity across the country.,2026-10-10
+SD-C-2021-10-25,source_type,https://smex.org/internet-access-in-sudan-is-of-unprecedented-importance/,internet and telecom services were the first to be suspended.,2026-10-10
+SD-C-2021-10-25,end,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,when a significant restoration of service was observed on multiple providers in Sudan after 24 days offline,2026-10-10
+SD-C-2021-10-25,scope,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,many of the remaining fixed-line telecommunications networks were cut for several hours,2026-10-10
+SD-C-2021-10-25,scope,https://smex.org/internet-access-in-sudan-is-of-unprecedented-importance/,All internet and telecom services were suspended.,2026-10-10
+SD-C-2021-12-25,start,https://www.accessnow.org/update-internet-shutdown-sudan/,"internet services were disrupted on Saturday, 25 December.",2026-10-10
+SD-C-2021-12-25,source_type,https://www.accessnow.org/update-internet-shutdown-sudan/,"[paraphrase from fetch summary, not verbatim] Access Now attributes the 25 December disruption to authorities.",2026-10-10
+SD-C-2021-12-25,predictability,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,"[paraphrase from fetch summary, not verbatim] Mobile internet was cut for about 16 hours before planned demonstrations, exactly two months after the coup.",2026-10-10
+SD-C-2021-12-30,start,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,Internet service was cut again for many users on Thursday 30 December for approximately 10 hours,2026-10-10
+SD-C-2021-12-30,scope,https://www.businessday.co.za/bd/world/2021-12-30-telecoms-regulator-shuts-down-internet-in-khartoum-source/,Internet services appeared to be disrupted in the Sudanese capital Khartoum on Thursday ahead of planned protests.,2026-10-10
+SD-C-2021-12-30,source_type,https://www.businessday.co.za/bd/world/2021-12-30-telecoms-regulator-shuts-down-internet-in-khartoum-source/,the order to shut down came from the Sudan National Telecommunications Corporation.,2026-10-10
+SD-C-2021-12-30,end,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-reports-of-coup-attempt-Q8ov93yn,Internet service was cut again for many users on Thursday 30 December for approximately 10 hours,2026-10-10
+SD-C-2021-12-30,predictability,https://www.businessday.co.za/bd/world/2021-12-30-telecoms-regulator-shuts-down-internet-in-khartoum-source/,Internet services appeared to be disrupted in the Sudanese capital Khartoum on Thursday ahead of planned protests.,2026-10-10
+SD-C-2022-01-02,start,https://www.accessnow.org/update-internet-shutdown-sudan/,"authorities again disrupted the internet, this time for 12 hours.",2026-10-10
+SD-C-2022-01-02,source_type,https://www.accessnow.org/update-internet-shutdown-sudan/,"authorities again disrupted the internet, this time for 12 hours.",2026-10-10
+SD-C-2022-01-02,subtype,https://www.arabnews.com/node/1996706/middle-east,"mobile Internet services were cut from mid-morning ahead of the planned protests, the first of the year.",2026-10-10
+SD-C-2022-01-02,end,https://www.arabnews.com/node/1996706/middle-east,They were restored in the evening.,2026-10-10
+SD-C-2022-01-02,predictability,https://www.arabnews.com/node/1996706/middle-east,"mobile Internet services were cut from mid-morning ahead of the planned protests, the first of the year.",2026-10-10
+SD-C-2022-06-11,source_type,https://blog.cloudflare.com/syria-sudan-algeria-exam-internet-shutdown/,Internet service will be suspended during the Sudanese certificate exam sessions,2026-10-10
+SD-C-2022-06-11,predictability,https://blog.cloudflare.com/syria-sudan-algeria-exam-internet-shutdown/,"[paraphrase from fetch summary, not verbatim] Per a published schedule from AccessNow, the Secondary Certificate Exams run daily from June 11-22, except June 17.",2026-10-10
+SD-C-2022-06-11,scope,https://pulse.internetsociety.org/en/blog/exam-season-sudan/,Internet access was disrupted for everyone.,2026-10-10
+SD-C-2022-06-11,start,https://blog.cloudflare.com/syria-sudan-algeria-exam-internet-shutdown/,"[paraphrase from fetch summary, not verbatim] Near-complete shutdowns were seen on June 11, 12, and 13, from 0530-0830 UTC.",2026-10-10
+SD-C-2022-06-11,end,https://pulse.internetsociety.org/en/blog/exam-season-sudan/,"[paraphrase from fetch summary, not verbatim] Exam schedule table lists Mathematics on 22 June 2022 as the last exam.",2026-10-10
+SD-C-2022-06-30,start,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-protests-against-military-junta-QAdPrkAl,after 8 a.m. local time Thursday 30 June 2022,2026-10-10
+SD-C-2022-06-30,scope,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-protests-against-military-junta-QAdPrkAl,across multiple mobile and fixed-line internet providers including state operator Sudatel.,2026-10-10
+SD-C-2022-06-30,source_type,https://www.accessnow.org/update-internet-shutdown-sudan/,"Authorities in Sudan have once again shut down access to the internet, digital communication platforms, SMS, and calls.",2026-10-10
+SD-C-2022-06-30,end,https://www.accessnow.org/update-internet-shutdown-sudan/,Internet access was restored after almost 24 hours.,2026-10-10
+SD-C-2022-06-30,predictability,https://netblocks.org/reports/internet-disrupted-in-sudan-amid-protests-against-military-junta-QAdPrkAl,took to the streets to call for a civilian-led government.,2026-10-10
+SD-C-2022-10-25,start,https://netblocks.org/reports/internet-disrupted-in-sudan-on-anniversary-of-military-coup-JApxLNAd,from the morning of Tuesday 25 October 2022.,2026-10-10
+SD-C-2022-10-25,source_type,https://netblocks.org/reports/internet-disrupted-in-sudan-on-anniversary-of-military-coup-JApxLNAd,News of an internet shutdown order issued to operators circulated a day prior to the incident.,2026-10-10
+SD-C-2022-10-25,scope,https://therecord.media/internet-is-shut-down-in-sudan-on-anniversary-of-military-coup/,"Mobile operators Zain, Sudatel and MTN were down",2026-10-10
+SD-C-2022-10-25,end,https://netblocks.org/reports/internet-disrupted-in-sudan-on-anniversary-of-military-coup-JApxLNAd,lasted approximately eight hours.,2026-10-10
+SD-C-2022-10-25,predictability,https://netblocks.org/reports/internet-disrupted-in-sudan-on-anniversary-of-military-coup-JApxLNAd,ahead of planned pro-democracy protests to mark the first anniversary,2026-10-10
+SD-C-2023-04-16,source_type,https://www.developingtelecoms.com/telecom-business/operator-news/14863-mtn-sudan-ordered-to-block-and-resume-services-as-fighting-intensifies.html,was ordered by the state regulator to block then restore access to internet services,2026-10-10
+SD-C-2023-04-16,scope,https://blog.cloudflare.com/sudan-armed-conflict-impact-on-the-internet-since-april-15-2023/,reportedly blocked Internet services on April 16,2026-10-10
+SD-C-2023-04-16,start,https://www.developingtelecoms.com/telecom-business/operator-news/14863-mtn-sudan-ordered-to-block-and-resume-services-as-fighting-intensifies.html,Within the space of a few hours on Sunday 16th April,2026-10-10
+SD-C-2023-04-16,end,https://blog.cloudflare.com/sudan-armed-conflict-impact-on-the-internet-since-april-15-2023/,it mostly recovered after 10:00 UTC.,2026-10-10
+SD-C-2023-04-16,predictability,https://smex.org/internet-and-telecom-shutdowns-in-sudan-who-is-responsible/,the authorities gave them a directive to block internet services in the country,2026-10-10
+SD-C-2023-04-23,source_type,https://blog.cloudflare.com/sudan-armed-conflict-impact-on-the-internet-since-april-15-2023/,There was no official reason given for those major disruptions that had a nationwide impact.,2026-10-10
+SD-C-2023-04-23,source_type,https://smex.org/internet-and-telecom-shutdowns-in-sudan-who-is-responsible/,"On April 23, the Sudanese Armed Forces announced that the RSF occupied Sudatel Center.",2026-10-10
+SD-C-2023-04-23,scope,https://blog.cloudflare.com/sudan-armed-conflict-impact-on-the-internet-since-april-15-2023/,There was no official reason given for those major disruptions that had a nationwide impact.,2026-10-10
+SD-C-2023-04-23,start,https://smex.org/internet-and-telecom-shutdowns-in-sudan-who-is-responsible/,"On April 23, the Sudanese Armed Forces announced that the RSF occupied Sudatel Center.",2026-10-10
+SD-C-2023-04-23,end,https://blog.cloudflare.com/sudan-armed-conflict-impact-on-the-internet-since-april-15-2023/,10 hours on April 24.,2026-10-10
+SD-C-2023-04-23,predictability,https://smex.org/internet-and-telecom-shutdowns-in-sudan-who-is-responsible/,This shut down the company's telecom and internet services and isolated users from the rest of the world.,2026-10-10
+SD-C-2024-02-02,start,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,"On February 2, Cloudflare observed a loss of traffic at AS15706 (Sudatel) and AS36972 (MTN Sudan),",2026-10-10
+SD-C-2024-02-02,scope,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,with a similar loss occurring on February 7 at AS36998 (Zain Sudan / SDN Mobitel).,2026-10-10
+SD-C-2024-02-02,source_type,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,"Our sources confirmed that @RSFSudan forces tookover data centers of ISPs in Khartoum, #Sudan.",2026-10-10
+SD-C-2024-02-02,source_type,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,"It is likely that the Internet outages observed across these providers are related to these takeovers,",2026-10-10
+SD-C-2024-02-02,end,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,Traffic had not yet returned on MTN Sudan by the end of the first quarter.,2026-10-10
+SD-C-2024-02-02,predictability,https://blog.cloudflare.com/q1-2024-internet-disruption-summary/,"the military conflict that has been underway in the country since April 15, 2023.",2026-10-10

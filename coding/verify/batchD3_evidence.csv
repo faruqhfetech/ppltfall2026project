@@ -1,0 +1,12 @@
+event_uid,field,url,quote,accessed
+KE-C-2024-06-25,source_type,https://pulse.internetsociety.org/blog/kenya-internet-disrupted-amidst-protests,[PARAPHRASE] we cannot verify whether the disruption was due to actions of the Kenyan government,2026-10-16
+KE-C-2024-06-25,source_type,https://ioda.inetintel.cc.gatech.edu/reports/the-kenya-june-25-2024-internet-disruption-subsea-cable-cut-or-shutdown/,"[PARAPHRASE] shows 3 signatures of a government-directed shutdown, 2 signatures of a spontaneous outage",2026-10-16
+KE-C-2025-06-25,source_type,https://www.accessnow.org/press-release/kenya-must-obey-court-orders-and-keepiton-during-protests/,"[PARAPHRASE] condemn a move by authorities to block the messaging app, Telegram",2026-10-16
+KE-C-2025-06-25,scope,https://explorer.ooni.org/findings/224470320900,[PARAPHRASE] Telegram Web services were inaccessible starting from 11:50 UTC (14:50 local time) on at least three networks in Kenya.,2026-10-16
+KE-C-2025-06-25,start,https://explorer.ooni.org/findings/224470320900,"[PARAPHRASE] On 25th June 2025, Telegram was blocked in Kenya on at least three networks amid anti-government protests.",2026-10-16
+KE-C-2025-06-25,end,https://explorer.ooni.org/findings/224470320900,"[PARAPHRASE] The block was lifted the same day, 25th June 2025.",2026-10-16
+KE-C-2025-06-25,scope,https://www.kenyans.co.ke/news/113506-telegram-restricted-kenya-amid-charged-demos-nairobi,[PARAPHRASE] restrictions ... across major Internet Service Providers (ISPs),2026-10-16
+KE-C-2025-07-07,scope,https://www.kenyans.co.ke/news/113922-netblocks-confirms-four-hour-telegram-outage-saba-saba-day,[PARAPHRASE] the outage was observed from 4am to 8am across multiple Internet Service Providers (ISPs),2026-10-16
+KE-C-2025-07-07,source_type,https://www.kenyans.co.ke/news/113922-netblocks-confirms-four-hour-telegram-outage-saba-saba-day,[PARAPHRASE] Netblocks did not explicitly reveal the reason for the outage,2026-10-16
+KE-C-2025-11-03,start,https://www.kenyans.co.ke/news/117671-telegram-restricted-kenya-kcse-exams-begin,[PARAPHRASE] Confirmed: Metrics show that messaging app Telegram has been restricted in Kenya as KCSE school exams are held,2026-10-16
+KE-C-2025-11-03,source_type,https://www.techblogsafrica.com/2025/11/telegram-blocked-kenya-kcse-2025.html,"[PARAPHRASE] We await official communication from the government, via the Communication Authority of Kenya.",2026-10-16

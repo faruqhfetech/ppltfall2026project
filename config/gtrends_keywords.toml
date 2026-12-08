@@ -1,0 +1,36 @@
+# Google Trends search terms and topics.
+#
+# one request per term, so each has its own 0-100 scale
+
+[groups]
+circumvention = ["VPN", "Psiphon", "Tor Browser", "proxy"]
+crypto = ["Bitcoin", "USDT", "Binance"]
+
+# local extras; empty lists are skipped
+[local]
+LK = []   # e.g. Sinhala / Tamil terms for VPN
+LB = []   # e.g. Arabic terms; "lirarate"
+SD = []   # Arabic terms
+ET = []   # Amharic terms
+MM = []   # Burmese terms; locally popular VPN apps
+PK = []
+EG = []
+GH = []
+KE = []
+NG = []
+
+[settings]
+repeats = 3          # independent pulls per series, averaged in cleaning
+sleep_seconds = 8     # pause between requests; the script backs off on rate limits
+
+# Exploratory financial-exit TOPICS (added after the event analysis). Google Trends topic IDs are language-independent, so they
+# capture searches in Arabic, Amharic, Burmese, Sinhala, Urdu etc. without
+# guessing local strings. IDs from pytrends suggestions().
+[topics_financial]
+usd = "/m/09nqf"               # United States Dollar (Currency)
+exchange_rate = "/m/018m33"    # Exchange rate (Topic)
+fx_black_market = "/g/1hc0qxlkb"  # Currency black market (Topic)
+tether = "/g/11f31p2h9x"       # Tether (Cryptocurrency)
+binance = "/g/11hcz1r4wl"      # Binance (Company)
+gold = "/m/025rs2z"            # Gold (Chemical element; includes gold price searches)
+bitcoin = "/m/05p0rrx"         # Bitcoin topic, for comparison with the Bitcoin search term
